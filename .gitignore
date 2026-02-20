@@ -1,0 +1,6 @@
+data/data.csv
+data/enriched_data.csv
+venv/*
+backend/__pycache__/*
+.DS_Store
+.gitignore
